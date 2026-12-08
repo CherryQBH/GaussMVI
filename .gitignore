@@ -1,0 +1,16 @@
+# Exclude generated binaries, medical data, and experiment outputs.
+__pycache__/
+*.py[cod]
+*.so
+*.pt
+*.pth
+*.pickle
+*.pkl
+*.npy
+*.npz
+*.nrrd
+*.nii
+*.nii.gz
+data/
+outputs/
+gaussmvi_nested_run/

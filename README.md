@@ -1,4 +1,4 @@
-# GaussMVI: NRRD to nested-CV classification
+# GaussMVI
 
 This archive contains the complete GaussMVI evaluation pipeline used for the reported experiment. It joins four-phase CT Gaussian generation with the single-branch Serialized Patch Transformer (SPT), model-hotspot analysis, and prototype-memory classification.
 
